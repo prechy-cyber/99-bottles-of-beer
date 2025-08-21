@@ -1,0 +1,85 @@
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #f4f6fb 0%, #ffe29f 100%);
+  padding: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+
+.card {
+  background: #fff;
+  border-radius: 24px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+  padding: 40px 32px 32px 32px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.beer-emoji {
+  font-size: 48px;
+  animation: bounce 1.2s infinite alternate;
+  margin-bottom: 8px;
+}
+
+@keyframes bounce {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-12px); }
+}
+
+.fancy-heading {
+  font-family: 'Pacifico', cursive;
+  font-size: 2.2rem;
+  color: black;
+  margin-bottom: 24px;
+  letter-spacing: 1px;
+  text-shadow: 0 2px 8px #ffe29f;
+}
+
+
+.modern-btn {
+  background: linear-gradient(90deg, #ff9800 0%, #ffd600 100%);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 14px 32px;
+  font-size: 20px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(255,152,0,0.12);
+  transition: transform 0.2s, background 0.2s;
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+}
+.modern-btn:hover {
+  background: linear-gradient(90deg, #ffd600 0%, #ff9800 100%);
+  transform: scale(1.07);
+}
+
+
+.song-area {
+  margin-top: 10px;
+  background: #fff8e1;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(255,152,0,0.08);
+  padding: 18px;
+  max-height: 320px;
+  overflow-y: auto;
+  white-space: pre-line;
+  text-align: left;
+  font-size: 17px;
+  color: #6d4c00;
+  opacity: 0;
+  animation: fadeInSong 1.2s forwards;
+}
+
+@keyframes fadeInSong {
+  to { opacity: 1; }
+}
